@@ -1,0 +1,5 @@
+{
+  "name": "ATS Resume Screener",
+  "description": "Upload your resume to get an ATS compatibility score, AI-generation detection, and actionable feedback to improve your chances of passing modern screening algorithms.",
+  "requestFramePermissions": []
+}
